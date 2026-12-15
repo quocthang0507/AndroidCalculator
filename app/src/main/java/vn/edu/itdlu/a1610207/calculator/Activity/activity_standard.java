@@ -26,6 +26,7 @@ import java.util.List;
 
 import vn.edu.itdlu.a1610207.calculator.Core.CoreFunctions;
 import vn.edu.itdlu.a1610207.calculator.Core.PolishNotation;
+import vn.edu.itdlu.a1610207.calculator.Core.UiUtils;
 import vn.edu.itdlu.a1610207.calculator.Database.Calculation;
 import vn.edu.itdlu.a1610207.calculator.Database.CustomAdapter;
 import vn.edu.itdlu.a1610207.calculator.Database.Database;
@@ -60,6 +61,7 @@ public class activity_standard extends AppCompatActivity implements AdapterView.
         Log.i(getResources().getString(R.string.tag), "Opening activity_standard...");
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_standard);
+        UiUtils.applySystemBarInsets(this, findViewById(R.id.standard_content_frame));
         Toolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
         if (getSupportActionBar() != null) {

@@ -13,12 +13,14 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
+import androidx.core.content.ContextCompat;
 
 import java.util.ArrayList;
 import java.util.List;
 
 import vn.edu.itdlu.a1610207.calculator.Core.CoreFunctions;
 import vn.edu.itdlu.a1610207.calculator.Core.PolishNotation;
+import vn.edu.itdlu.a1610207.calculator.Core.UiUtils;
 import vn.edu.itdlu.a1610207.calculator.R;
 
 public class activity_programmer extends AppCompatActivity implements TextWatcher {
@@ -51,6 +53,7 @@ public class activity_programmer extends AppCompatActivity implements TextWatche
         Log.i(getResources().getString(R.string.tag), "Opening activity_programmer...");
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_programmer);
+        UiUtils.applySystemBarInsets(this, findViewById(android.R.id.content));
         Toolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
         if (getSupportActionBar() != null) {
@@ -79,10 +82,13 @@ public class activity_programmer extends AppCompatActivity implements TextWatche
     }
 
     void resetMode() {
-        btn_bin.setTypeface(Typeface.DEFAULT);
-        btn_oct.setTypeface(Typeface.DEFAULT);
-        btn_hex.setTypeface(Typeface.DEFAULT);
-        btn_dec.setTypeface(Typeface.DEFAULT);
+        Button[] baseBtns = {btn_bin, btn_oct, btn_hex, btn_dec};
+        int inactiveColor = ContextCompat.getColor(this, R.color.text_secondary);
+        for (Button btn : baseBtns) {
+            btn.setTypeface(Typeface.DEFAULT);
+            btn.setBackgroundResource(android.R.color.transparent);
+            btn.setTextColor(inactiveColor);
+        }
         tv_oct.removeTextChangedListener(this);
         tv_hex.removeTextChangedListener(this);
         tv_dec.removeTextChangedListener(this);
@@ -125,12 +131,18 @@ public class activity_programmer extends AppCompatActivity implements TextWatche
         }
     }
 
+    private void setActiveBaseStyle(Button activeBtn) {
+        activeBtn.setTypeface(Typeface.DEFAULT_BOLD);
+        activeBtn.setBackgroundResource(R.drawable.bg_pill);
+        activeBtn.setTextColor(ContextCompat.getColor(this, R.color.colorPrimary));
+    }
+
     void changeStatusButtons(String stt) {
         makeAllNumberButtonsDisable();
         Button button;
         switch (stt) {
             case DEC:
-                btn_dec.setTypeface(Typeface.DEFAULT_BOLD);
+                setActiveBaseStyle(btn_dec);
                 temp = tv_dec;
                 for (int id : listID) {
                     button = findViewById(id);
@@ -142,7 +154,7 @@ public class activity_programmer extends AppCompatActivity implements TextWatche
                 }
                 break;
             case HEX:
-                btn_hex.setTypeface(Typeface.DEFAULT_BOLD);
+                setActiveBaseStyle(btn_hex);
                 temp = tv_hex;
                 for (int id : listID) {
                     button = findViewById(id);
@@ -151,7 +163,7 @@ public class activity_programmer extends AppCompatActivity implements TextWatche
                 }
                 break;
             case OCT:
-                btn_oct.setTypeface(Typeface.DEFAULT_BOLD);
+                setActiveBaseStyle(btn_oct);
                 temp = tv_oct;
                 for (int id : listID) {
                     button = findViewById(id);
@@ -163,7 +175,7 @@ public class activity_programmer extends AppCompatActivity implements TextWatche
                 }
                 break;
             case BIN:
-                btn_bin.setTypeface(Typeface.DEFAULT_BOLD);
+                setActiveBaseStyle(btn_bin);
                 temp = tv_bin;
                 Button btn_0 = findViewById(R.id.btn_0);
                 Button btn_1 = findViewById(R.id.btn_1);

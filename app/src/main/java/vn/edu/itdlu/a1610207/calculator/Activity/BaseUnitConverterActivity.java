@@ -15,6 +15,7 @@ import androidx.appcompat.widget.Toolbar;
 import java.util.ArrayList;
 
 import vn.edu.itdlu.a1610207.calculator.Core.CoreFunctions;
+import vn.edu.itdlu.a1610207.calculator.Core.UiUtils;
 import vn.edu.itdlu.a1610207.calculator.R;
 
 /**
@@ -44,6 +45,7 @@ public abstract class BaseUnitConverterActivity extends AppCompatActivity implem
         Log.i(getResources().getString(R.string.tag), "Opening " + getClass().getSimpleName() + "...");
         super.onCreate(savedInstanceState);
         setContentView(getLayoutResId());
+        UiUtils.applySystemBarInsets(this, findViewById(android.R.id.content));
         Toolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
         if (getSupportActionBar() != null) {

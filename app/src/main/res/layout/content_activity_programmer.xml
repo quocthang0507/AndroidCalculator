@@ -5,198 +5,258 @@
     android:id="@+id/layout_programmer"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/background"
     android:orientation="vertical"
-    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    android:paddingLeft="6dp"
+    android:paddingRight="6dp"
+    android:paddingBottom="6dp"
     tools:context=".Activity.activity_programmer"
     tools:ignore="HardcodedText"
     tools:showIn="@layout/activity_programmer">
 
-    <TextView
-        android:id="@+id/tv_exp"
-        style="@style/MyTextView"
-        android:layout_weight="2.2"
-        android:gravity="center_vertical|right"
-        android:textSize="55sp" />
-
-    <TextView
-        android:id="@+id/tv_result"
-        style="@style/MyTextView"
-        android:layout_weight="2.3"
-        android:gravity="center_vertical|right"
-        android:text="0"
-        android:textSize="@dimen/display_text_size" />
-
     <LinearLayout
-        style="@style/MyLinearLayout"
-        android:layout_weight="2.4">
-
-        <Button
-            android:id="@+id/btn_hex"
-            style="@style/MyMiniButton"
-            android:onClick="btn_base_OnClick"
-            android:text="HEX" />
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        android:layout_marginBottom="6dp"
+        android:background="@drawable/bg_card"
+        android:orientation="vertical"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
 
         <TextView
-            android:id="@+id/tv_hex"
-            style="@style/MyMiniTextView"
-            android:layout_marginLeft="5pt" />
-    </LinearLayout>
-
-    <LinearLayout
-        style="@style/MyLinearLayout"
-        android:layout_weight="2.4">
-
-        <Button
-            android:id="@+id/btn_dec"
-            style="@style/MyMiniButton"
-            android:onClick="btn_base_OnClick"
-            android:text="DEC" />
+            android:id="@+id/tv_exp"
+            style="@style/MyTextView"
+            android:gravity="center_vertical|end"
+            android:textColor="@color/text_secondary"
+            android:textSize="16sp" />
 
         <TextView
-            android:id="@+id/tv_dec"
-            style="@style/MyMiniTextView"
-            android:layout_marginLeft="5pt" />
+            android:id="@+id/tv_result"
+            style="@style/MyTextView"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center_vertical|end"
+            android:text="0"
+            android:textSize="34sp"
+            app:autoSizeMaxTextSize="34sp"
+            app:autoSizeMinTextSize="18sp"
+            app:autoSizeStepGranularity="2sp"
+            app:autoSizeTextType="uniform" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="4dp"
+            android:background="@color/surface_border" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="12dp">
+
+            <Button
+                android:id="@+id/btn_hex"
+                style="@style/MyMiniButton"
+                android:onClick="btn_base_OnClick"
+                android:text="HEX" />
+
+            <TextView
+                android:id="@+id/tv_hex"
+                style="@style/MyMiniTextView"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="12dp">
+
+            <Button
+                android:id="@+id/btn_dec"
+                style="@style/MyMiniButton"
+                android:onClick="btn_base_OnClick"
+                android:text="DEC" />
+
+            <TextView
+                android:id="@+id/tv_dec"
+                style="@style/MyMiniTextView"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="12dp">
+
+            <Button
+                android:id="@+id/btn_oct"
+                style="@style/MyMiniButton"
+                android:onClick="btn_base_OnClick"
+                android:text="OCT" />
+
+            <TextView
+                android:id="@+id/tv_oct"
+                style="@style/MyMiniTextView"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="12dp">
+
+            <Button
+                android:id="@+id/btn_bin"
+                style="@style/MyMiniButton"
+                android:onClick="btn_base_OnClick"
+                android:text="BIN" />
+
+            <TextView
+                android:id="@+id/tv_bin"
+                style="@style/MyMiniTextView"
+                android:layout_marginStart="8dp"
+                android:maxLines="2"
+                android:singleLine="false"
+                android:textSize="12sp" />
+        </LinearLayout>
     </LinearLayout>
 
-    <LinearLayout
-        style="@style/MyLinearLayout"
-        android:layout_weight="2.4">
-
-        <Button
-            android:id="@+id/btn_oct"
-            style="@style/MyMiniButton"
-            android:onClick="btn_base_OnClick"
-            android:text="OCT" />
-
-        <TextView
-            android:id="@+id/tv_oct"
-            style="@style/MyMiniTextView"
-            android:layout_marginLeft="5pt" />
-    </LinearLayout>
-
-    <LinearLayout
-        style="@style/MyLinearLayout"
-        android:layout_weight="2.4">
-
-        <Button
-            android:id="@+id/btn_bin"
-            style="@style/MyMiniButton"
-            android:onClick="btn_base_OnClick"
-            android:text="BIN" />
-
-        <TextView
-            android:id="@+id/tv_bin"
-            style="@style/MyMiniTextView"
-            android:layout_marginLeft="5pt"
-            android:maxLines="2" />
-    </LinearLayout>
-
-    <LinearLayout
-        style="@style/MyLinearLayout"
-        android:layout_weight="2.3">
+    <LinearLayout style="@style/MyLinearLayout">
 
         <Button
             android:id="@+id/btn_or"
             style="@style/MyButton"
             android:onClick="btn_opr_OnClick"
-            android:text="Or" />
+            android:text="Or"
+            android:textSize="16sp" />
 
         <Button
             android:id="@+id/btn_xor"
             style="@style/MyButton"
             android:onClick="btn_opr_OnClick"
-            android:text="Xor" />
+            android:text="Xor"
+            android:textSize="16sp" />
 
         <Button
             android:id="@+id/btn_not"
             style="@style/MyButton"
             android:onClick="btn_not_onClick"
-            android:text="Not" />
+            android:text="Not"
+            android:textSize="16sp" />
 
         <Button
             android:id="@+id/btn_and"
             style="@style/MyButton"
             android:onClick="btn_opr_OnClick"
-            android:text="And" />
-
+            android:text="And"
+            android:textSize="16sp" />
     </LinearLayout>
 
-    <LinearLayout
-        style="@style/MyLinearLayout"
-        android:layout_weight="2.3">
+    <LinearLayout style="@style/MyLinearLayout">
 
         <Button
             android:id="@+id/btn_lsh"
             style="@style/MyButton"
             android:onClick="btn_opr_OnClick"
-            android:text="Lsh" />
+            android:text="Lsh"
+            android:textSize="16sp" />
 
         <Button
             android:id="@+id/btn_rsh"
             style="@style/MyButton"
             android:onClick="btn_opr_OnClick"
-            android:text="Rsh" />
+            android:text="Rsh"
+            android:textSize="16sp" />
 
         <Button
             android:id="@+id/btn_rol"
             style="@style/MyButton"
             android:onClick="btn_rotateLeft_onClick"
-            android:text="RoL" />
+            android:text="RoL"
+            android:textSize="16sp" />
 
         <Button
             android:id="@+id/btn_ror"
             style="@style/MyButton"
             android:onClick="btn_rotateRight_onClick"
-            android:text="RoR" />
-
+            android:text="RoR"
+            android:textSize="16sp" />
     </LinearLayout>
 
-    <LinearLayout
-        style="@style/MyLinearLayout"
-        android:layout_weight="2.3">
+    <LinearLayout style="@style/MyLinearLayout">
 
         <Button
             android:id="@+id/btn_CE"
-            style="@style/MyButton"
+            style="@style/MyClearButton"
             android:onClick="btn_delete_onClick"
-            android:text="CE" />
+            android:text="CE"
+            android:textSize="16sp" />
 
         <ImageButton
             android:id="@+id/btn_back"
-            style="@style/MyButton"
+            style="@style/MyClearButton"
+            android:padding="10dp"
+            android:scaleType="centerInside"
             android:onClick="btn_backspace_onClick"
-            android:src="@drawable/ic_backspace" />
+            android:src="@drawable/ic_backspace"
+            app:tint="@color/button_clear_text" />
 
         <ImageButton
             android:id="@+id/btn_div"
-            style="@style/MyButton"
+            style="@style/MyOperatorButton"
+            android:padding="11dp"
+            android:scaleType="centerInside"
             android:onClick="btn_opr_OnClick"
-            android:src="@drawable/ic_div" />
+            android:src="@drawable/ic_div"
+            app:tint="@color/button_operator_text" />
 
         <ImageButton
             android:id="@+id/btn_mul"
-            style="@style/MyButton"
+            style="@style/MyOperatorButton"
+            android:padding="11dp"
+            android:scaleType="centerInside"
             android:onClick="btn_opr_OnClick"
-            android:src="@drawable/ic_mul" />
+            android:src="@drawable/ic_mul"
+            app:tint="@color/button_operator_text" />
 
         <ImageButton
             android:id="@+id/btn_sub"
-            style="@style/MyButton"
+            style="@style/MyOperatorButton"
+            android:padding="11dp"
+            android:scaleType="centerInside"
             android:onClick="btn_opr_OnClick"
-            android:src="@drawable/ic_minus" />
+            android:src="@drawable/ic_minus"
+            app:tint="@color/button_operator_text" />
 
         <ImageButton
             android:id="@+id/btn_plus"
-            style="@style/MyButton"
+            style="@style/MyOperatorButton"
+            android:padding="11dp"
+            android:scaleType="centerInside"
             android:onClick="btn_opr_OnClick"
-            android:src="@drawable/ic_plus" />
-
+            android:src="@drawable/ic_plus"
+            app:tint="@color/button_operator_text" />
     </LinearLayout>
 
     <LinearLayout
         android:id="@+id/row_1"
-        style="@style/MyLinearLayout"
-        android:layout_weight="2.3">
+        style="@style/MyLinearLayout">
 
         <Button
             android:id="@+id/btn_a"
@@ -227,13 +287,11 @@
             style="@style/MyNumberButton"
             android:onClick="btn_number_OnClick"
             android:text="9" />
-
     </LinearLayout>
 
     <LinearLayout
         android:id="@+id/row_2"
-        style="@style/MyLinearLayout"
-        android:layout_weight="2.3">
+        style="@style/MyLinearLayout">
 
         <Button
             android:id="@+id/btn_c"
@@ -246,7 +304,6 @@
             style="@style/MyButton"
             android:onClick="btn_number_OnClick"
             android:text="D" />
-
 
         <Button
             android:id="@+id/btn_4"
@@ -265,13 +322,11 @@
             style="@style/MyNumberButton"
             android:onClick="btn_number_OnClick"
             android:text="6" />
-
     </LinearLayout>
 
     <LinearLayout
         android:id="@+id/row_3"
-        style="@style/MyLinearLayout"
-        android:layout_weight="2.3">
+        style="@style/MyLinearLayout">
 
         <Button
             android:id="@+id/btn_e"
@@ -302,12 +357,9 @@
             style="@style/MyNumberButton"
             android:onClick="btn_number_OnClick"
             android:text="3" />
-
     </LinearLayout>
 
-    <LinearLayout
-        style="@style/MyLinearLayout"
-        android:layout_weight="2.3">
+    <LinearLayout style="@style/MyLinearLayout">
 
         <Button
             android:id="@+id/btn_open"
@@ -324,6 +376,8 @@
         <ImageButton
             android:id="@+id/btn_neg"
             style="@style/MyButton"
+            android:padding="11dp"
+            android:scaleType="centerInside"
             android:onClick="btn_neg_onClick"
             android:src="@drawable/ic_plus_minus" />
 
@@ -335,10 +389,9 @@
 
         <Button
             android:id="@+id/btn_equal"
-            style="@style/MyButton"
+            style="@style/MyEqualButton"
             android:onClick="btn_equal_OnClick"
             android:text="=" />
-
     </LinearLayout>
 
 </LinearLayout>

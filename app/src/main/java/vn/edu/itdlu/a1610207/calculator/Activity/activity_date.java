@@ -28,6 +28,7 @@ import java.util.Locale;
 import java.util.Map;
 
 import vn.edu.itdlu.a1610207.calculator.Core.CoreFunctions;
+import vn.edu.itdlu.a1610207.calculator.Core.UiUtils;
 import vn.edu.itdlu.a1610207.calculator.R;
 
 public class activity_date extends AppCompatActivity implements AdapterView.OnItemSelectedListener, View.OnClickListener {
@@ -49,6 +50,7 @@ public class activity_date extends AppCompatActivity implements AdapterView.OnIt
         Log.i(getResources().getString(R.string.tag), "Opening activity_date...");
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_date);
+        UiUtils.applySystemBarInsets(this, findViewById(android.R.id.content));
         Toolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
         if (getSupportActionBar() != null) {

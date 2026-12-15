@@ -1,194 +1,243 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-	xmlns:app="http://schemas.android.com/apk/res-auto"
-	xmlns:tools="http://schemas.android.com/tools"
-	android:id="@+id/layout_standard"
-	android:layout_width="match_parent"
-	android:layout_height="match_parent"
-	android:background="@color/background"
-	android:orientation="vertical"
-	app:layout_behavior="@string/appbar_scrolling_view_behavior"
-	tools:context=".Activity.activity_standard"
-	tools:ignore="HardcodedText"
-	tools:showIn="@layout/activity_standard">
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layout_standard"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    android:paddingLeft="6dp"
+    android:paddingRight="6dp"
+    android:paddingBottom="6dp"
+    tools:context=".Activity.activity_standard"
+    tools:ignore="HardcodedText"
+    tools:showIn="@layout/activity_standard">
 
-	<TextView
-		android:id="@+id/formula"
-		style="@style/MyTextView"
-		android:gravity="center_vertical|right"
-		android:textSize="@dimen/formula_text_size" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        android:layout_marginBottom="8dp"
+        android:layout_weight="2.1"
+        android:background="@drawable/bg_card"
+        android:gravity="bottom"
+        android:orientation="vertical"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp">
 
-	<TextView
-		android:id="@+id/result"
-		style="@style/MyTextView"
-		android:gravity="center_vertical|right"
-		android:text="0"
-		android:textSize="@dimen/display_text_size" />
+        <TextView
+            android:id="@+id/formula"
+            style="@style/MyTextView"
+            android:gravity="center_vertical|end"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/formula_text_size" />
 
-	<LinearLayout style="@style/MyLinearLayout">
+        <TextView
+            android:id="@+id/result"
+            style="@style/MyTextView"
+            android:layout_marginTop="4dp"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center_vertical|end"
+            android:text="0"
+            android:textSize="@dimen/display_text_size"
+            app:autoSizeMaxTextSize="48sp"
+            app:autoSizeMinTextSize="20sp"
+            app:autoSizeStepGranularity="2sp"
+            app:autoSizeTextType="uniform" />
+    </LinearLayout>
 
-		<Button
-			android:id="@+id/btn_percent"
-			style="@style/MyButton"
-			android:onClick="btn_percent_OnClick"
-			android:text="%" />
+    <LinearLayout style="@style/MyLinearLayout">
 
-		<ImageButton
-			android:id="@+id/btn_sqrt"
-			style="@style/MyButton"
-			android:onClick="btn_sqrt_OnClick"
-			android:src="@drawable/ic_sqrt" />
+        <Button
+            android:id="@+id/btn_percent"
+            style="@style/MyButton"
+            android:onClick="btn_percent_OnClick"
+            android:text="%" />
 
-		<ImageButton
-			android:id="@+id/btn_square"
-			style="@style/MyButton"
-			android:onClick="btn_square_OnClick"
-			android:src="@drawable/ic_square" />
+        <ImageButton
+            android:id="@+id/btn_sqrt"
+            style="@style/MyButton"
+            android:padding="14dp"
+            android:scaleType="centerInside"
+            android:onClick="btn_sqrt_OnClick"
+            android:src="@drawable/ic_sqrt" />
 
-		<ImageButton
-			android:id="@+id/btn_inverse"
-			style="@style/MyButton"
-			android:onClick="btn_reverse_OnClick"
-			android:src="@drawable/ic_inverse" />
+        <ImageButton
+            android:id="@+id/btn_square"
+            style="@style/MyButton"
+            android:padding="14dp"
+            android:scaleType="centerInside"
+            android:onClick="btn_square_OnClick"
+            android:src="@drawable/ic_square" />
 
-	</LinearLayout>
+        <ImageButton
+            android:id="@+id/btn_inverse"
+            style="@style/MyButton"
+            android:padding="14dp"
+            android:scaleType="centerInside"
+            android:onClick="btn_reverse_OnClick"
+            android:src="@drawable/ic_inverse" />
 
-	<LinearLayout style="@style/MyLinearLayout">
+    </LinearLayout>
 
-		<Button
-			android:id="@+id/btn_CE"
-			style="@style/MyButton"
-			android:onClick="btn_delete_OnClick"
-			android:text="CE" />
+    <LinearLayout style="@style/MyLinearLayout">
 
-		<Button
-			android:id="@+id/btn_C"
-			style="@style/MyButton"
-			android:onClick="btn_deleteAll_OnClick"
-			android:text="C" />
+        <Button
+            android:id="@+id/btn_CE"
+            style="@style/MyClearButton"
+            android:onClick="btn_delete_OnClick"
+            android:text="CE" />
 
-		<ImageButton
-			android:id="@+id/btn_back"
-			style="@style/MyButton"
-			android:onClick="btn_backspace_OnClick"
-			android:src="@drawable/ic_backspace" />
+        <Button
+            android:id="@+id/btn_C"
+            style="@style/MyClearButton"
+            android:onClick="btn_deleteAll_OnClick"
+            android:text="C" />
 
-		<ImageButton
-			android:id="@+id/btn_div"
-			style="@style/MyButton"
-			android:onClick="btn_opr_OnClick"
-			android:src="@drawable/ic_div" />
+        <ImageButton
+            android:id="@+id/btn_back"
+            style="@style/MyClearButton"
+            android:padding="14dp"
+            android:scaleType="centerInside"
+            android:onClick="btn_backspace_OnClick"
+            android:src="@drawable/ic_backspace"
+            app:tint="@color/button_clear_text" />
 
-	</LinearLayout>
+        <ImageButton
+            android:id="@+id/btn_div"
+            style="@style/MyOperatorButton"
+            android:padding="15dp"
+            android:scaleType="centerInside"
+            android:onClick="btn_opr_OnClick"
+            android:src="@drawable/ic_div"
+            app:tint="@color/button_operator_text" />
 
-	<LinearLayout style="@style/MyLinearLayout">
+    </LinearLayout>
 
-		<Button
-			android:id="@+id/btn_7"
-			style="@style/MyNumberButton"
-			android:onClick="btn_number_OnClick"
-			android:text="7" />
+    <LinearLayout style="@style/MyLinearLayout">
 
-		<Button
-			android:id="@+id/btn_8"
-			style="@style/MyNumberButton"
-			android:onClick="btn_number_OnClick"
-			android:text="8" />
+        <Button
+            android:id="@+id/btn_7"
+            style="@style/MyNumberButton"
+            android:onClick="btn_number_OnClick"
+            android:text="7" />
 
-		<Button
-			android:id="@+id/btn_9"
-			style="@style/MyNumberButton"
-			android:onClick="btn_number_OnClick"
-			android:text="9" />
+        <Button
+            android:id="@+id/btn_8"
+            style="@style/MyNumberButton"
+            android:onClick="btn_number_OnClick"
+            android:text="8" />
 
-		<ImageButton
-			android:id="@+id/btn_mul"
-			style="@style/MyButton"
-			android:onClick="btn_opr_OnClick"
-			android:src="@drawable/ic_mul" />
+        <Button
+            android:id="@+id/btn_9"
+            style="@style/MyNumberButton"
+            android:onClick="btn_number_OnClick"
+            android:text="9" />
 
-	</LinearLayout>
+        <ImageButton
+            android:id="@+id/btn_mul"
+            style="@style/MyOperatorButton"
+            android:padding="15dp"
+            android:scaleType="centerInside"
+            android:onClick="btn_opr_OnClick"
+            android:src="@drawable/ic_mul"
+            app:tint="@color/button_operator_text" />
 
-	<LinearLayout style="@style/MyLinearLayout">
+    </LinearLayout>
 
-		<Button
-			android:id="@+id/btn_4"
-			style="@style/MyNumberButton"
-			android:onClick="btn_number_OnClick"
-			android:text="4" />
+    <LinearLayout style="@style/MyLinearLayout">
 
-		<Button
-			android:id="@+id/btn_5"
-			style="@style/MyNumberButton"
-			android:onClick="btn_number_OnClick"
-			android:text="5" />
+        <Button
+            android:id="@+id/btn_4"
+            style="@style/MyNumberButton"
+            android:onClick="btn_number_OnClick"
+            android:text="4" />
 
-		<Button
-			android:id="@+id/btn_6"
-			style="@style/MyNumberButton"
-			android:onClick="btn_number_OnClick"
-			android:text="6" />
+        <Button
+            android:id="@+id/btn_5"
+            style="@style/MyNumberButton"
+            android:onClick="btn_number_OnClick"
+            android:text="5" />
 
-		<ImageButton
-			android:id="@+id/btn_sub"
-			style="@style/MyButton"
-			android:onClick="btn_opr_OnClick"
-			android:src="@drawable/ic_minus" />
+        <Button
+            android:id="@+id/btn_6"
+            style="@style/MyNumberButton"
+            android:onClick="btn_number_OnClick"
+            android:text="6" />
 
-	</LinearLayout>
+        <ImageButton
+            android:id="@+id/btn_sub"
+            style="@style/MyOperatorButton"
+            android:padding="15dp"
+            android:scaleType="centerInside"
+            android:onClick="btn_opr_OnClick"
+            android:src="@drawable/ic_minus"
+            app:tint="@color/button_operator_text" />
 
-	<LinearLayout style="@style/MyLinearLayout">
+    </LinearLayout>
 
-		<Button
-			android:id="@+id/btn_1"
-			style="@style/MyNumberButton"
-			android:onClick="btn_number_OnClick"
-			android:text="1" />
+    <LinearLayout style="@style/MyLinearLayout">
 
-		<Button
-			android:id="@+id/btn_2"
-			style="@style/MyNumberButton"
-			android:onClick="btn_number_OnClick"
-			android:text="2" />
+        <Button
+            android:id="@+id/btn_1"
+            style="@style/MyNumberButton"
+            android:onClick="btn_number_OnClick"
+            android:text="1" />
 
-		<Button
-			android:id="@+id/btn_3"
-			style="@style/MyNumberButton"
-			android:onClick="btn_number_OnClick"
-			android:text="3" />
+        <Button
+            android:id="@+id/btn_2"
+            style="@style/MyNumberButton"
+            android:onClick="btn_number_OnClick"
+            android:text="2" />
 
-		<ImageButton
-			android:id="@+id/btn_plus"
-			style="@style/MyButton"
-			android:onClick="btn_opr_OnClick"
-			android:src="@drawable/ic_plus" />
-	</LinearLayout>
+        <Button
+            android:id="@+id/btn_3"
+            style="@style/MyNumberButton"
+            android:onClick="btn_number_OnClick"
+            android:text="3" />
 
-	<LinearLayout style="@style/MyLinearLayout">
+        <ImageButton
+            android:id="@+id/btn_plus"
+            style="@style/MyOperatorButton"
+            android:padding="15dp"
+            android:scaleType="centerInside"
+            android:onClick="btn_opr_OnClick"
+            android:src="@drawable/ic_plus"
+            app:tint="@color/button_operator_text" />
+    </LinearLayout>
 
-		<ImageButton
-			android:id="@+id/btn_neg"
-			style="@style/MyButton"
-			android:onClick="btn_neg_OnClick"
-			android:src="@drawable/ic_plus_minus" />
+    <LinearLayout style="@style/MyLinearLayout">
 
-		<Button
-			android:id="@+id/btn_0"
-			style="@style/MyNumberButton"
-			android:onClick="btn_number_OnClick"
-			android:text="0" />
+        <ImageButton
+            android:id="@+id/btn_neg"
+            style="@style/MyButton"
+            android:padding="14dp"
+            android:scaleType="centerInside"
+            android:onClick="btn_neg_OnClick"
+            android:src="@drawable/ic_plus_minus" />
 
-		<Button
-			android:id="@+id/btn_dot"
-			style="@style/MyButton"
-			android:onClick="btn_dot_OnClick"
-			android:text="." />
+        <Button
+            android:id="@+id/btn_0"
+            style="@style/MyNumberButton"
+            android:onClick="btn_number_OnClick"
+            android:text="0" />
 
-		<ImageButton
-			android:id="@+id/btn_equal"
-			style="@style/MyButton"
-			android:onClick="btn_equal_OnClick"
-			android:src="@drawable/ic_equal" />
-	</LinearLayout>
+        <Button
+            android:id="@+id/btn_dot"
+            style="@style/MyNumberButton"
+            android:onClick="btn_dot_OnClick"
+            android:text="." />
+
+        <ImageButton
+            android:id="@+id/btn_equal"
+            style="@style/MyEqualButton"
+            android:padding="15dp"
+            android:scaleType="centerInside"
+            android:onClick="btn_equal_OnClick"
+            android:src="@drawable/ic_equal"
+            app:tint="@android:color/white" />
+    </LinearLayout>
 
 </LinearLayout>

@@ -15,6 +15,7 @@ import androidx.drawerlayout.widget.DrawerLayout;
 
 import com.google.android.material.navigation.NavigationView;
 
+import vn.edu.itdlu.a1610207.calculator.Core.UiUtils;
 import vn.edu.itdlu.a1610207.calculator.R;
 import vn.edu.itdlu.a1610207.calculator.myDialogFragment;
 
@@ -47,6 +48,7 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
         Log.i(getResources().getString(R.string.tag), "Opening MainActivity...");
         super.onCreate(savedInstanceState);
         setContentView(R.layout.main_activity);
+        UiUtils.applySystemBarInsets(this, findViewById(R.id.content_frame));
         map();
         addEventListener();
         setToolbar();
@@ -72,6 +74,19 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
 
     void addEventListener() {
         navigationView.setNavigationItemSelectedListener(this);
+        findViewById(R.id.card_standard).setOnClickListener(v -> launchActivity(STANDARD_MODE, activity_standard.class));
+        findViewById(R.id.card_scientific).setOnClickListener(v -> launchActivity(SCIENTIFIC_MODE, activity_scientific.class));
+        findViewById(R.id.card_programmer).setOnClickListener(v -> launchActivity(PROGRAMMER_MODE, activity_programmer.class));
+        findViewById(R.id.card_date).setOnClickListener(v -> launchActivity(DATE_CALCULATION_MODE, activity_date.class));
+        findViewById(R.id.card_currency).setOnClickListener(v -> launchActivity(CURRENCY_CONVERTER_MODE, activity_currency.class));
+        findViewById(R.id.card_length).setOnClickListener(v -> launchActivity(LENGTH_CONVERTER_MODE, activity_length.class));
+        findViewById(R.id.card_weight).setOnClickListener(v -> launchActivity(WEIGHT_AND_MASS_CONVERTER_MODE, activity_weight.class));
+        findViewById(R.id.card_temperature).setOnClickListener(v -> launchActivity(TEMPERATURE_CONVERTER_MODE, activity_temperature.class));
+        findViewById(R.id.card_area).setOnClickListener(v -> launchActivity(AREA_CONVERTER_MODE, activity_area.class));
+        findViewById(R.id.card_volume).setOnClickListener(v -> launchActivity(VOLUME_CONVERTER_MODE, activity_volume.class));
+        findViewById(R.id.card_data).setOnClickListener(v -> launchActivity(DATA_CONVERTER_MODE, activity_data.class));
+        findViewById(R.id.card_speed).setOnClickListener(v -> launchActivity(SPEED_CONVERTER_MODE, activity_speed.class));
+        findViewById(R.id.tv_more_converters).setOnClickListener(v -> drawerLayout.openDrawer(GravityCompat.START));
     }
 
     /**

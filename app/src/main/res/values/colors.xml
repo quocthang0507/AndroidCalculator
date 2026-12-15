@@ -1,9 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#008577</color>
-    <color name="colorPrimaryDark">#00574B</color>
-    <color name="icon">#D81B60</color>
-    <color name="background">#E3E3E3</color>
-    <color name="button">#F0F0F0</color>
-    <color name="number">#FAFAFA</color>
+    <color name="colorPrimary">#0F766E</color>
+    <color name="colorPrimaryDark">#115E59</color>
+    <color name="colorAccent">#0F766E</color>
+    <color name="icon">#0F766E</color>
+    <color name="background">#F3F5F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_border">#E2E8F0</color>
+    <color name="button">#E8EEF3</color>
+    <color name="button_operator">#DBEAFE</color>
+    <color name="button_operator_text">#1D4ED8</color>
+    <color name="button_equal">#0F766E</color>
+    <color name="button_clear">#FEE2E2</color>
+    <color name="button_clear_text">#B91C1C</color>
+    <color name="number">#FFFFFF</color>
+    <color name="pill_bg">#CCFBF1</color>
+    <color name="circle_btn_bg">#CCFBF1</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="ripple_light">#1F000000</color>
+    <color name="ripple_dark">#33FFFFFF</color>
 </resources>

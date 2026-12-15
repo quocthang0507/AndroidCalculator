@@ -16,6 +16,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 
 import vn.edu.itdlu.a1610207.calculator.Core.CoreFunctions;
+import vn.edu.itdlu.a1610207.calculator.Core.UiUtils;
 import vn.edu.itdlu.a1610207.calculator.R;
 
 public class activity_temperature extends AppCompatActivity implements View.OnClickListener {
@@ -30,6 +31,7 @@ public class activity_temperature extends AppCompatActivity implements View.OnCl
         Log.i(getResources().getString(R.string.tag), "Opening activity_temperature...");
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_temperature);
+        UiUtils.applySystemBarInsets(this, findViewById(android.R.id.content));
         Toolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
         if (getSupportActionBar() != null) {

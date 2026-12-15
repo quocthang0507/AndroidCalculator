@@ -1,111 +1,93 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-	<uses-permission android:name="android.permission.INTERNET" />
-	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-	<uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
 
-	<application
-		android:allowBackup="true"
-		android:icon="@mipmap/ic_launcher"
-		android:label="@string/app_name"
-		android:roundIcon="@mipmap/ic_launcher"
-		android:supportsRtl="true"
-		android:theme="@style/Theme.AppCompat.Light.NoActionBar">
-		<activity
-			android:name=".Activity.MainActivity"
-			android:exported="true">
-			<intent-filter>
-				<action android:name="android.intent.action.MAIN" />
-
-				<category android:name="android.intent.category.LAUNCHER" />
-			</intent-filter>
-		</activity>
-		<activity
-			android:name=".Activity.activity_standard"
-			android:exported="false"
-			android:label="@string/title_activity_standard"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_programmer"
-			android:exported="false"
-			android:label="@string/title_activity_programmer"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_scientific"
-			android:exported="false"
-			android:label="@string/title_activity_scientific"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_date"
-			android:exported="false"
-			android:label="@string/title_activity_date"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_angle"
-			android:exported="false"
-			android:label="@string/title_activity_angle"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_area"
-			android:exported="false"
-			android:label="@string/title_activity_area"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_currency"
-			android:exported="false"
-			android:label="@string/title_activity_currency"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_data"
-			android:exported="false"
-			android:label="@string/title_activity_data"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_energy"
-			android:exported="false"
-			android:label="@string/title_activity_energy"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_length"
-			android:exported="false"
-			android:label="@string/title_activity_length"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_power"
-			android:exported="false"
-			android:label="@string/title_activity_power"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_pressure"
-			android:exported="false"
-			android:label="@string/title_activity_pressure"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_weight"
-			android:exported="false"
-			android:label="@string/title_activity_weight"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_volume"
-			android:exported="false"
-			android:label="@string/title_activity_volume"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_time"
-			android:exported="false"
-			android:label="@string/title_activity_time"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_temperature"
-			android:exported="false"
-			android:label="@string/title_activity_temperature"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-		<activity
-			android:name=".Activity.activity_speed"
-			android:exported="false"
-			android:label="@string/title_activity_speed"
-			android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
-	</application>
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme.NoActionBar">
+        <activity
+            android:name=".Activity.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Activity.activity_standard"
+            android:exported="false"
+            android:label="@string/title_activity_standard" />
+        <activity
+            android:name=".Activity.activity_programmer"
+            android:exported="false"
+            android:label="@string/title_activity_programmer" />
+        <activity
+            android:name=".Activity.activity_scientific"
+            android:exported="false"
+            android:label="@string/title_activity_scientific" />
+        <activity
+            android:name=".Activity.activity_date"
+            android:exported="false"
+            android:label="@string/title_activity_date" />
+        <activity
+            android:name=".Activity.activity_angle"
+            android:exported="false"
+            android:label="@string/title_activity_angle" />
+        <activity
+            android:name=".Activity.activity_area"
+            android:exported="false"
+            android:label="@string/title_activity_area" />
+        <activity
+            android:name=".Activity.activity_currency"
+            android:exported="false"
+            android:label="@string/title_activity_currency" />
+        <activity
+            android:name=".Activity.activity_data"
+            android:exported="false"
+            android:label="@string/title_activity_data" />
+        <activity
+            android:name=".Activity.activity_energy"
+            android:exported="false"
+            android:label="@string/title_activity_energy" />
+        <activity
+            android:name=".Activity.activity_length"
+            android:exported="false"
+            android:label="@string/title_activity_length" />
+        <activity
+            android:name=".Activity.activity_power"
+            android:exported="false"
+            android:label="@string/title_activity_power" />
+        <activity
+            android:name=".Activity.activity_pressure"
+            android:exported="false"
+            android:label="@string/title_activity_pressure" />
+        <activity
+            android:name=".Activity.activity_weight"
+            android:exported="false"
+            android:label="@string/title_activity_weight" />
+        <activity
+            android:name=".Activity.activity_volume"
+            android:exported="false"
+            android:label="@string/title_activity_volume" />
+        <activity
+            android:name=".Activity.activity_time"
+            android:exported="false"
+            android:label="@string/title_activity_time" />
+        <activity
+            android:name=".Activity.activity_temperature"
+            android:exported="false"
+            android:label="@string/title_activity_temperature" />
+        <activity
+            android:name=".Activity.activity_speed"
+            android:exported="false"
+            android:label="@string/title_activity_speed" />
+    </application>
 
 </manifest>

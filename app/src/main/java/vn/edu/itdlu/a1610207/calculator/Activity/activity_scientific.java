@@ -18,6 +18,7 @@ import androidx.appcompat.widget.Toolbar;
 
 import vn.edu.itdlu.a1610207.calculator.Core.CoreFunctions;
 import vn.edu.itdlu.a1610207.calculator.Core.PolishNotation;
+import vn.edu.itdlu.a1610207.calculator.Core.UiUtils;
 import vn.edu.itdlu.a1610207.calculator.Database.Calculation;
 import vn.edu.itdlu.a1610207.calculator.Database.Database;
 import vn.edu.itdlu.a1610207.calculator.R;
@@ -43,6 +44,7 @@ public class activity_scientific extends AppCompatActivity {
         Log.i(getResources().getString(R.string.tag), "Opening activity_scientific...");
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_scientific);
+        UiUtils.applySystemBarInsets(this, findViewById(android.R.id.content));
         Toolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
         if (getSupportActionBar() != null) {
