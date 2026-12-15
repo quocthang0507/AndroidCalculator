@@ -1,14 +1,16 @@
 package vn.edu.itdlu.a1610207.calculator;
 
-import android.app.AlertDialog;
 import android.app.Dialog;
-import android.content.DialogInterface;
 import android.os.Bundle;
 
-public class myDialogFragment extends android.app.DialogFragment {
-    String title;
-    String message;
-    String button;
+import androidx.annotation.NonNull;
+import androidx.appcompat.app.AlertDialog;
+import androidx.fragment.app.DialogFragment;
+
+public class myDialogFragment extends DialogFragment {
+    private String title;
+    private String message;
+    private String button;
 
     public myDialogFragment() {
         title = "About...";
@@ -32,16 +34,13 @@ public class myDialogFragment extends android.app.DialogFragment {
         this.button = button;
     }
 
+    @NonNull
     @Override
     public Dialog onCreateDialog(Bundle savedInstanceState) {
-        AlertDialog.Builder builder = new AlertDialog.Builder(getActivity());
+        AlertDialog.Builder builder = new AlertDialog.Builder(requireActivity());
         builder.setTitle(title);
         builder.setMessage(message);
-        builder.setPositiveButton(button, new DialogInterface.OnClickListener() {
-            @Override
-            public void onClick(DialogInterface dialogInterface, int i) {
-
-            }
+        builder.setPositiveButton(button, (dialogInterface, i) -> {
         });
         return builder.create();
     }

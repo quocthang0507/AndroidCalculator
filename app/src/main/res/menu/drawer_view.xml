@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
-	<!-->Group of Calculator-->
+	<!-- Group of Calculator-->
 	<group
 		android:id="@+id/group1"
 		android:checkableBehavior="single"
@@ -27,7 +27,7 @@
 			android:tooltipText="@string/calc_date" />
 	</group>
 
-	<!-->Group of Converter-->
+	<!-- Group of Converter-->
 	<group
 		android:id="@+id/group2"
 		android:checkableBehavior="single"
@@ -99,7 +99,7 @@
 			android:tooltipText="@string/con_ang" />
 	</group>
 
-	<!-->About-->
+	<!-- About-->
 	<group android:checkableBehavior="single">
 		<item
 			android:id="@+id/about"

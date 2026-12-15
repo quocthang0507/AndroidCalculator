@@ -167,6 +167,30 @@
             android:onClick="btn_backspace_onClick"
             android:src="@drawable/ic_backspace" />
 
+        <ImageButton
+            android:id="@+id/btn_div"
+            style="@style/MyButton"
+            android:onClick="btn_opr_OnClick"
+            android:src="@drawable/ic_div" />
+
+        <ImageButton
+            android:id="@+id/btn_mul"
+            style="@style/MyButton"
+            android:onClick="btn_opr_OnClick"
+            android:src="@drawable/ic_mul" />
+
+        <ImageButton
+            android:id="@+id/btn_sub"
+            style="@style/MyButton"
+            android:onClick="btn_opr_OnClick"
+            android:src="@drawable/ic_minus" />
+
+        <ImageButton
+            android:id="@+id/btn_plus"
+            style="@style/MyButton"
+            android:onClick="btn_opr_OnClick"
+            android:src="@drawable/ic_plus" />
+
     </LinearLayout>
 
     <LinearLayout

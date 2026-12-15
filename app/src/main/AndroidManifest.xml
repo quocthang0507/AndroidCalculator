@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-	package="vn.edu.itdlu.a1610207.calculator">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
 	<uses-permission android:name="android.permission.INTERNET" />
 	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
@@ -13,7 +12,9 @@
 		android:roundIcon="@mipmap/ic_launcher"
 		android:supportsRtl="true"
 		android:theme="@style/Theme.AppCompat.Light.NoActionBar">
-		<activity android:name=".Activity.MainActivity">
+		<activity
+			android:name=".Activity.MainActivity"
+			android:exported="true">
 			<intent-filter>
 				<action android:name="android.intent.action.MAIN" />
 
@@ -22,70 +23,87 @@
 		</activity>
 		<activity
 			android:name=".Activity.activity_standard"
+			android:exported="false"
 			android:label="@string/title_activity_standard"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_programmer"
+			android:exported="false"
 			android:label="@string/title_activity_programmer"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_scientific"
+			android:exported="false"
 			android:label="@string/title_activity_scientific"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_date"
+			android:exported="false"
 			android:label="@string/title_activity_date"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_angle"
+			android:exported="false"
 			android:label="@string/title_activity_angle"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_area"
+			android:exported="false"
 			android:label="@string/title_activity_area"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_currency"
+			android:exported="false"
 			android:label="@string/title_activity_currency"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_data"
+			android:exported="false"
 			android:label="@string/title_activity_data"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_energy"
+			android:exported="false"
 			android:label="@string/title_activity_energy"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_length"
+			android:exported="false"
 			android:label="@string/title_activity_length"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_power"
+			android:exported="false"
 			android:label="@string/title_activity_power"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_pressure"
+			android:exported="false"
 			android:label="@string/title_activity_pressure"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_weight"
+			android:exported="false"
 			android:label="@string/title_activity_weight"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_volume"
+			android:exported="false"
 			android:label="@string/title_activity_volume"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_time"
+			android:exported="false"
 			android:label="@string/title_activity_time"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_temperature"
+			android:exported="false"
 			android:label="@string/title_activity_temperature"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 		<activity
 			android:name=".Activity.activity_speed"
+			android:exported="false"
 			android:label="@string/title_activity_speed"
 			android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
 	</application>
